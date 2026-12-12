@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>鋼魂戰線 — 斷嶽「破城太刀・天裂」戰鬥演出</title>
-    <script type="module" crossorigin src="./assets/index-Vpb2GYDq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D2TEIT1c.css">
+    <script type="module" crossorigin src="./assets/index-DPRu10dj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BsbHsMPy.css">
   </head>
   <body>
     <div id="app">
@@ -25,9 +25,13 @@
 
       <nav id="mode-bar" class="mode-bar" aria-label="招式模式">
         <span class="mode-label">招式模式</span>
-        <button type="button" data-mode="ult" class="mode-btn active">大招：破城太刀・天裂（52s）</button>
-        <button type="button" data-mode="slash" class="mode-btn">小招①：疾風二連斬（約 7.8s）</button>
-        <button type="button" data-mode="wave" class="mode-btn">小招②：月牙真空刃（約 7.8s）</button>
+        <button type="button" data-mode="ult" class="mode-btn active">⚡ 52s 大招</button>
+        <button type="button" data-mode="modular" class="mode-btn">⚔️ 小招（攻守解耦模組）</button>
+        <span id="combo-groups" class="combo-groups" hidden>
+          <span class="combo-grp"><b>攻方固定片 ATK</b><button type="button" class="chip" data-atk="slash">① 疾風突進斬</button><button type="button" class="chip" data-atk="wave">② 月牙真空刃</button></span>
+          <span class="combo-grp"><b>守方固定片 DEF</b><button type="button" class="chip" data-def="hit">受擊硬直</button><button type="button" class="chip" data-def="guard">護盾格擋</button><button type="button" class="chip" data-def="evade">噴射閃避</button></span>
+        </span>
+        <span id="chain-pill" class="chain-pill" hidden></span>
       </nav>
 
       <main class="theater-wrap">

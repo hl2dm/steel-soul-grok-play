@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>鋼魂戰線 — 斷嶽「破城太刀・天裂」戰鬥演出</title>
-    <script type="module" crossorigin src="./assets/index-DmCRjCUE.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Df8aX6OJ.css">
+    <script type="module" crossorigin src="./assets/index-BjO6Q4FW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bt-ArcNm.css">
   </head>
   <body>
     <div id="app">
@@ -25,8 +25,9 @@
 
       <nav id="mode-bar" class="mode-bar" aria-label="招式模式">
         <span class="mode-label">招式模式</span>
+        <button type="button" data-mode="battle" class="mode-btn">🗺️ 棋盤實戰（機戰風）</button>
+        <button type="button" data-mode="modular" class="mode-btn">⚔️ 模組混搭（N+M）</button>
         <button type="button" data-mode="ult" class="mode-btn active">⚡ 52s 大招</button>
-        <button type="button" data-mode="modular" class="mode-btn">⚔️ 小招（攻守解耦模組）</button>
         <span id="combo-groups" class="combo-groups" hidden>
           <span class="combo-grp"><b>機體 UNIT</b><button type="button" class="chip" data-unit="danyue">⚔️ 斷嶽</button><button type="button" class="chip" data-unit="azure">🎯 蒼穹零式</button></span>
           <span class="combo-grp" id="atk-grp"><b>攻方固定片 ATK</b></span>
@@ -37,7 +38,7 @@
 
       <main class="theater-wrap">
         <div class="screen-bezel">
-          <canvas id="battle-canvas" width="1280" height="720"></canvas>
+          <div class="canvas-wrap"><canvas id="battle-canvas" width="1280" height="720"></canvas><div id="board-ui" class="board-ui" hidden></div></div>
           <div class="status-strip">
             <span id="shot-indicator" class="shot-pill">ACT 1 ｜ 二頭身機體進場對峙 (右我左敵)</span>
             <input id="timeline-slider" type="range" min="0" max="52" step="0.05" value="0" />

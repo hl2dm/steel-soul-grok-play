@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>鋼魂戰線 — 斷嶽「破城太刀・天裂」戰鬥演出</title>
-    <script type="module" crossorigin src="./assets/index-B8SlfPAO.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-2LIOj749.css">
+    <script type="module" crossorigin src="./assets/index-Vpb2GYDq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D2TEIT1c.css">
   </head>
   <body>
     <div id="app">
       <header class="topbar">
         <div class="brand">
           <span class="gen-badge">原創戰術RPG戰鬥演出</span><span id="ver-badge" class="ver-badge">Grok Imagine 版</span>
-          <h1>鋼魂戰線 — 斷嶽（右方我軍）VS 赫鴉・改（左方敵軍）「破城太刀・天裂」</h1>
+          <h1 id="page-title">鋼魂戰線 — 斷嶽（右方我軍）VS 赫鴉・改（左方敵軍）「破城太刀・天裂」</h1>
         </div>
         <div class="toolbar">
           <button id="btn-version" type="button" class="version-btn" title="切換同一時間軸的兩版影片 (V)">🎬 影片版本：Grok Imagine ⇄ 點擊切換 Seedance 原版</button>
@@ -22,6 +22,13 @@
           <button id="btn-reload" type="button" title="熱重載 public/dreamina_assets 最新即夢素材">🔄 熱重載即夢素材</button>
         </div>
       </header>
+
+      <nav id="mode-bar" class="mode-bar" aria-label="招式模式">
+        <span class="mode-label">招式模式</span>
+        <button type="button" data-mode="ult" class="mode-btn active">大招：破城太刀・天裂（52s）</button>
+        <button type="button" data-mode="slash" class="mode-btn">小招①：疾風二連斬（約 7.8s）</button>
+        <button type="button" data-mode="wave" class="mode-btn">小招②：月牙真空刃（約 7.8s）</button>
+      </nav>
 
       <main class="theater-wrap">
         <div class="screen-bezel">
